@@ -19,7 +19,6 @@ from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error
 import os, joblib
 
 
-
 global filename
 global classifier
 global X, y, X_train, X_test, y_train, y_test ,Predictions
